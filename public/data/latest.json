@@ -1,417 +1,8 @@
 {
-  "analyzed_at": "2026-12-31T00:30:10.269781+09:00",
-  "market_date": "2026-12-30",
+  "analyzed_at": "2027-01-01T00:39:43.283996+09:00",
+  "market_date": "2026-12-31",
   "total_analyzed": 224,
   "buy_signals": [
-    {
-      "ticker": "4385.T",
-      "name": "メルカリ",
-      "pattern": "inverse_head_shoulders",
-      "pattern_name_ja": "逆三尊",
-      "win_rate": 95,
-      "direction": "buy",
-      "current_price": 3793.0,
-      "signal_price": 3741.0,
-      "pattern_detail": {
-        "start_date": "2026-10-22",
-        "end_date": "2026-12-17",
-        "key_points": [
-          {
-            "date": "2026-10-22",
-            "price": 3451.0,
-            "label": "left_shoulder"
-          },
-          {
-            "date": "2026-11-10",
-            "price": 3947.0,
-            "label": "left_neckline"
-          },
-          {
-            "date": "2026-11-20",
-            "price": 3141.0,
-            "label": "head"
-          },
-          {
-            "date": "2026-11-26",
-            "price": 3535.0,
-            "label": "right_neckline"
-          },
-          {
-            "date": "2026-12-07",
-            "price": 3315.0,
-            "label": "right_shoulder"
-          },
-          {
-            "date": "2026-12-17",
-            "price": 3830.0,
-            "label": "breakout"
-          }
-        ]
-      },
-      "confidence": "low",
-      "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4473.0
-        },
-        {
-          "date": "2026-08-19",
-          "close": 4750.0
-        },
-        {
-          "date": "2026-08-20",
-          "close": 4795.0
-        },
-        {
-          "date": "2026-08-21",
-          "close": 4745.0
-        },
-        {
-          "date": "2026-08-24",
-          "close": 4474.0
-        },
-        {
-          "date": "2026-08-25",
-          "close": 4456.0
-        },
-        {
-          "date": "2026-08-26",
-          "close": 4568.0
-        },
-        {
-          "date": "2026-08-27",
-          "close": 4593.0
-        },
-        {
-          "date": "2026-08-28",
-          "close": 4617.0
-        },
-        {
-          "date": "2026-08-31",
-          "close": 4633.0
-        },
-        {
-          "date": "2026-09-01",
-          "close": 4619.0
-        },
-        {
-          "date": "2026-09-02",
-          "close": 4250.0
-        },
-        {
-          "date": "2026-09-03",
-          "close": 4340.0
-        },
-        {
-          "date": "2026-09-04",
-          "close": 4443.0
-        },
-        {
-          "date": "2026-09-07",
-          "close": 4340.0
-        },
-        {
-          "date": "2026-09-08",
-          "close": 4100.0
-        },
-        {
-          "date": "2026-09-09",
-          "close": 3967.0
-        },
-        {
-          "date": "2026-09-10",
-          "close": 3921.0
-        },
-        {
-          "date": "2026-09-11",
-          "close": 3826.0
-        },
-        {
-          "date": "2026-09-14",
-          "close": 3886.0
-        },
-        {
-          "date": "2026-09-15",
-          "close": 3867.0
-        },
-        {
-          "date": "2026-09-16",
-          "close": 3621.0
-        },
-        {
-          "date": "2026-09-17",
-          "close": 3672.0
-        },
-        {
-          "date": "2026-09-18",
-          "close": 3699.0
-        },
-        {
-          "date": "2026-09-24",
-          "close": 3554.0
-        },
-        {
-          "date": "2026-09-25",
-          "close": 3635.0
-        },
-        {
-          "date": "2026-09-28",
-          "close": 3661.0
-        },
-        {
-          "date": "2026-09-29",
-          "close": 3585.0
-        },
-        {
-          "date": "2026-09-30",
-          "close": 3604.0
-        },
-        {
-          "date": "2026-10-01",
-          "close": 3620.0
-        },
-        {
-          "date": "2026-10-02",
-          "close": 3546.0
-        },
-        {
-          "date": "2026-10-05",
-          "close": 3556.0
-        },
-        {
-          "date": "2026-10-06",
-          "close": 3551.0
-        },
-        {
-          "date": "2026-10-07",
-          "close": 3600.0
-        },
-        {
-          "date": "2026-10-08",
-          "close": 3646.0
-        },
-        {
-          "date": "2026-10-09",
-          "close": 3737.0
-        },
-        {
-          "date": "2026-10-13",
-          "close": 3792.0
-        },
-        {
-          "date": "2026-10-14",
-          "close": 3708.0
-        },
-        {
-          "date": "2026-10-15",
-          "close": 3708.0
-        },
-        {
-          "date": "2026-10-16",
-          "close": 3821.0
-        },
-        {
-          "date": "2026-10-19",
-          "close": 3670.0
-        },
-        {
-          "date": "2026-10-20",
-          "close": 3591.0
-        },
-        {
-          "date": "2026-10-21",
-          "close": 3528.0
-        },
-        {
-          "date": "2026-10-22",
-          "close": 3451.0
-        },
-        {
-          "date": "2026-10-23",
-          "close": 3704.0
-        },
-        {
-          "date": "2026-10-26",
-          "close": 3474.0
-        },
-        {
-          "date": "2026-10-27",
-          "close": 3542.0
-        },
-        {
-          "date": "2026-10-28",
-          "close": 3566.0
-        },
-        {
-          "date": "2026-10-29",
-          "close": 3580.0
-        },
-        {
-          "date": "2026-10-30",
-          "close": 3573.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 3497.0
-        },
-        {
-          "date": "2026-11-04",
-          "close": 3501.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 3800.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 3583.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 3805.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 3947.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 3922.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 3773.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 3438.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 3412.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 3356.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 3249.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 3300.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 3141.0
-        },
-        {
-          "date": "2026-11-24",
-          "close": 3300.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 3463.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 3535.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 3520.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 3389.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 3365.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 3468.0
-        },
-        {
-          "date": "2026-12-03",
-          "close": 3392.0
-        },
-        {
-          "date": "2026-12-04",
-          "close": 3365.0
-        },
-        {
-          "date": "2026-12-07",
-          "close": 3315.0
-        },
-        {
-          "date": "2026-12-08",
-          "close": 3360.0
-        },
-        {
-          "date": "2026-12-09",
-          "close": 3430.0
-        },
-        {
-          "date": "2026-12-10",
-          "close": 3559.0
-        },
-        {
-          "date": "2026-12-11",
-          "close": 3512.0
-        },
-        {
-          "date": "2026-12-14",
-          "close": 3654.0
-        },
-        {
-          "date": "2026-12-15",
-          "close": 3694.0
-        },
-        {
-          "date": "2026-12-16",
-          "close": 3726.0
-        },
-        {
-          "date": "2026-12-17",
-          "close": 3830.0
-        },
-        {
-          "date": "2026-12-18",
-          "close": 3927.0
-        },
-        {
-          "date": "2026-12-21",
-          "close": 3930.0
-        },
-        {
-          "date": "2026-12-22",
-          "close": 3935.0
-        },
-        {
-          "date": "2026-12-23",
-          "close": 3900.0
-        },
-        {
-          "date": "2026-12-24",
-          "close": 3969.0
-        },
-        {
-          "date": "2026-12-25",
-          "close": 3915.0
-        },
-        {
-          "date": "2026-12-28",
-          "close": 3756.0
-        },
-        {
-          "date": "2026-12-29",
-          "close": 3793.0
-        }
-      ]
-    },
     {
       "ticker": "5401.T",
       "name": "日本製鉄",
@@ -419,7 +10,7 @@
       "pattern_name_ja": "逆三尊",
       "win_rate": 95,
       "direction": "buy",
-      "current_price": 725.0,
+      "current_price": 735.7999877929688,
       "signal_price": 704.5999755859375,
       "pattern_detail": {
         "start_date": "2026-08-21",
@@ -459,10 +50,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 693.6
-        },
         {
           "date": "2026-08-19",
           "close": 677.9
@@ -818,6 +405,10 @@
         {
           "date": "2026-12-29",
           "close": 725.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 735.8
         }
       ]
     },
@@ -828,7 +419,7 @@
       "pattern_name_ja": "逆三尊",
       "win_rate": 95,
       "direction": "buy",
-      "current_price": 6330.0,
+      "current_price": 6275.0,
       "signal_price": 5836.0,
       "pattern_detail": {
         "start_date": "2026-10-23",
@@ -868,10 +459,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 6285.0
-        },
         {
           "date": "2026-08-19",
           "close": 6063.0
@@ -1227,6 +814,10 @@
         {
           "date": "2026-12-29",
           "close": 6330.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6275.0
         }
       ]
     },
@@ -1237,7 +828,7 @@
       "pattern_name_ja": "逆三尊",
       "win_rate": 95,
       "direction": "buy",
-      "current_price": 1650.0,
+      "current_price": 1659.5,
       "signal_price": 1646.25,
       "pattern_detail": {
         "start_date": "2026-08-18",
@@ -1277,10 +868,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1444.5
-        },
         {
           "date": "2026-08-19",
           "close": 1447.0
@@ -1636,6 +1223,10 @@
         {
           "date": "2026-12-29",
           "close": 1650.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1659.5
         }
       ]
     },
@@ -1646,7 +1237,7 @@
       "pattern_name_ja": "逆三尊",
       "win_rate": 95,
       "direction": "buy",
-      "current_price": 3497.0,
+      "current_price": 3505.0,
       "signal_price": 3522.5,
       "pattern_detail": {
         "start_date": "2026-08-19",
@@ -1686,10 +1277,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3337.0
-        },
         {
           "date": "2026-08-19",
           "close": 3312.0
@@ -2045,6 +1632,10 @@
         {
           "date": "2026-12-29",
           "close": 3497.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3505.0
         }
       ]
     },
@@ -2055,7 +1646,7 @@
       "pattern_name_ja": "スパイクボトム",
       "win_rate": 91,
       "direction": "buy",
-      "current_price": 2874.5,
+      "current_price": 2856.5,
       "signal_price": 2782.0,
       "pattern_detail": {
         "start_date": "2026-12-10",
@@ -2080,10 +1671,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2987.5
-        },
         {
           "date": "2026-08-19",
           "close": 2773.0
@@ -2439,6 +2026,10 @@
         {
           "date": "2026-12-29",
           "close": 2874.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2856.5
         }
       ]
     },
@@ -2449,7 +2040,7 @@
       "pattern_name_ja": "スパイクボトム",
       "win_rate": 91,
       "direction": "buy",
-      "current_price": 3368.0,
+      "current_price": 3542.0,
       "signal_price": 3241.0,
       "pattern_detail": {
         "start_date": "2026-12-09",
@@ -2474,10 +2065,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3141.0
-        },
         {
           "date": "2026-08-19",
           "close": 3157.0
@@ -2833,6 +2420,10 @@
         {
           "date": "2026-12-29",
           "close": 3368.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3542.0
         }
       ]
     },
@@ -2843,7 +2434,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 1172.0,
+      "current_price": 1173.0,
       "signal_price": 1151.5,
       "pattern_detail": {
         "start_date": "2026-10-14",
@@ -2873,10 +2464,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1296.0
-        },
         {
           "date": "2026-08-19",
           "close": 1285.0
@@ -3232,6 +2819,10 @@
         {
           "date": "2026-12-29",
           "close": 1172.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1173.0
         }
       ]
     },
@@ -3242,7 +2833,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 12880.0,
+      "current_price": 12770.0,
       "signal_price": 12460.0,
       "pattern_detail": {
         "start_date": "2026-10-15",
@@ -3272,10 +2863,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 12695.0
-        },
         {
           "date": "2026-08-19",
           "close": 12195.0
@@ -3631,6 +3218,409 @@
         {
           "date": "2026-12-29",
           "close": 12880.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 12770.0
+        }
+      ]
+    },
+    {
+      "ticker": "1925.T",
+      "name": "大和ハウス",
+      "pattern": "double_bottom",
+      "pattern_name_ja": "ダブルボトム",
+      "win_rate": 89,
+      "direction": "buy",
+      "current_price": 2412.0,
+      "signal_price": 2401.0,
+      "pattern_detail": {
+        "start_date": "2026-10-29",
+        "end_date": "2026-12-30",
+        "key_points": [
+          {
+            "date": "2026-10-29",
+            "price": 2228.5,
+            "label": "bottom_1"
+          },
+          {
+            "date": "2026-11-16",
+            "price": 2401.0,
+            "label": "neckline"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 2266.5,
+            "label": "bottom_2"
+          },
+          {
+            "date": "2026-12-30",
+            "price": 2412.0,
+            "label": "breakout"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 4572.0
+        },
+        {
+          "date": "2026-08-20",
+          "close": 4651.0
+        },
+        {
+          "date": "2026-08-21",
+          "close": 4689.0
+        },
+        {
+          "date": "2026-08-24",
+          "close": 4700.0
+        },
+        {
+          "date": "2026-08-25",
+          "close": 4709.0
+        },
+        {
+          "date": "2026-08-26",
+          "close": 4717.0
+        },
+        {
+          "date": "2026-08-27",
+          "close": 4716.0
+        },
+        {
+          "date": "2026-08-28",
+          "close": 4716.0
+        },
+        {
+          "date": "2026-08-31",
+          "close": 4680.0
+        },
+        {
+          "date": "2026-09-01",
+          "close": 4744.0
+        },
+        {
+          "date": "2026-09-02",
+          "close": 4750.0
+        },
+        {
+          "date": "2026-09-03",
+          "close": 4766.0
+        },
+        {
+          "date": "2026-09-04",
+          "close": 4697.0
+        },
+        {
+          "date": "2026-09-07",
+          "close": 4634.0
+        },
+        {
+          "date": "2026-09-08",
+          "close": 4639.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 4631.0
+        },
+        {
+          "date": "2026-09-10",
+          "close": 4596.0
+        },
+        {
+          "date": "2026-09-11",
+          "close": 4598.0
+        },
+        {
+          "date": "2026-09-14",
+          "close": 4651.0
+        },
+        {
+          "date": "2026-09-15",
+          "close": 4587.0
+        },
+        {
+          "date": "2026-09-16",
+          "close": 4557.0
+        },
+        {
+          "date": "2026-09-17",
+          "close": 4626.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 4558.0
+        },
+        {
+          "date": "2026-09-24",
+          "close": 4532.0
+        },
+        {
+          "date": "2026-09-25",
+          "close": 4551.0
+        },
+        {
+          "date": "2026-09-28",
+          "close": 2174.5
+        },
+        {
+          "date": "2026-09-29",
+          "close": 2173.5
+        },
+        {
+          "date": "2026-09-30",
+          "close": 2196.0
+        },
+        {
+          "date": "2026-10-01",
+          "close": 2175.5
+        },
+        {
+          "date": "2026-10-02",
+          "close": 2144.5
+        },
+        {
+          "date": "2026-10-05",
+          "close": 2154.0
+        },
+        {
+          "date": "2026-10-06",
+          "close": 2152.5
+        },
+        {
+          "date": "2026-10-07",
+          "close": 2153.0
+        },
+        {
+          "date": "2026-10-08",
+          "close": 2166.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 2158.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 2191.0
+        },
+        {
+          "date": "2026-10-14",
+          "close": 2185.5
+        },
+        {
+          "date": "2026-10-15",
+          "close": 2203.0
+        },
+        {
+          "date": "2026-10-16",
+          "close": 2220.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 2253.0
+        },
+        {
+          "date": "2026-10-20",
+          "close": 2280.5
+        },
+        {
+          "date": "2026-10-21",
+          "close": 2267.5
+        },
+        {
+          "date": "2026-10-22",
+          "close": 2279.5
+        },
+        {
+          "date": "2026-10-23",
+          "close": 2302.5
+        },
+        {
+          "date": "2026-10-26",
+          "close": 2344.0
+        },
+        {
+          "date": "2026-10-27",
+          "close": 2299.5
+        },
+        {
+          "date": "2026-10-28",
+          "close": 2243.5
+        },
+        {
+          "date": "2026-10-29",
+          "close": 2228.5
+        },
+        {
+          "date": "2026-10-30",
+          "close": 2282.5
+        },
+        {
+          "date": "2026-11-02",
+          "close": 2299.5
+        },
+        {
+          "date": "2026-11-04",
+          "close": 2303.5
+        },
+        {
+          "date": "2026-11-05",
+          "close": 2391.0
+        },
+        {
+          "date": "2026-11-06",
+          "close": 2284.5
+        },
+        {
+          "date": "2026-11-09",
+          "close": 2310.5
+        },
+        {
+          "date": "2026-11-10",
+          "close": 2286.0
+        },
+        {
+          "date": "2026-11-11",
+          "close": 2262.5
+        },
+        {
+          "date": "2026-11-12",
+          "close": 2392.5
+        },
+        {
+          "date": "2026-11-13",
+          "close": 2380.5
+        },
+        {
+          "date": "2026-11-16",
+          "close": 2401.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 2371.5
+        },
+        {
+          "date": "2026-11-18",
+          "close": 2358.5
+        },
+        {
+          "date": "2026-11-19",
+          "close": 2373.0
+        },
+        {
+          "date": "2026-11-20",
+          "close": 2312.5
+        },
+        {
+          "date": "2026-11-24",
+          "close": 2292.0
+        },
+        {
+          "date": "2026-11-25",
+          "close": 2350.5
+        },
+        {
+          "date": "2026-11-26",
+          "close": 2338.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 2316.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 2317.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2335.5
+        },
+        {
+          "date": "2026-12-02",
+          "close": 2317.5
+        },
+        {
+          "date": "2026-12-03",
+          "close": 2313.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2304.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2316.5
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2296.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 2317.5
+        },
+        {
+          "date": "2026-12-10",
+          "close": 2313.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 2317.5
+        },
+        {
+          "date": "2026-12-14",
+          "close": 2340.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2316.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 2270.5
+        },
+        {
+          "date": "2026-12-17",
+          "close": 2266.5
+        },
+        {
+          "date": "2026-12-18",
+          "close": 2291.5
+        },
+        {
+          "date": "2026-12-21",
+          "close": 2296.5
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2345.5
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2344.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2349.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2354.0
+        },
+        {
+          "date": "2026-12-28",
+          "close": 2362.5
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2385.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2412.0
         }
       ]
     },
@@ -3641,7 +3631,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 5329.0,
+      "current_price": 5381.0,
       "signal_price": 5287.0,
       "pattern_detail": {
         "start_date": "2026-11-06",
@@ -3671,10 +3661,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5655.0
-        },
         {
           "date": "2026-08-19",
           "close": 5427.0
@@ -4030,6 +4016,10 @@
         {
           "date": "2026-12-29",
           "close": 5329.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 5381.0
         }
       ]
     },
@@ -4040,7 +4030,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 1253.5,
+      "current_price": 1258.5,
       "signal_price": 1236.0,
       "pattern_detail": {
         "start_date": "2026-11-11",
@@ -4070,10 +4060,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1315.0
-        },
         {
           "date": "2026-08-19",
           "close": 1308.5
@@ -4429,6 +4415,10 @@
         {
           "date": "2026-12-29",
           "close": 1253.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1258.5
         }
       ]
     },
@@ -4439,7 +4429,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 3923.0,
+      "current_price": 3904.0,
       "signal_price": 3872.0,
       "pattern_detail": {
         "start_date": "2026-11-06",
@@ -4469,10 +4459,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4195.0
-        },
         {
           "date": "2026-08-19",
           "close": 3985.0
@@ -4828,6 +4814,10 @@
         {
           "date": "2026-12-29",
           "close": 3923.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3904.0
         }
       ]
     },
@@ -4838,7 +4828,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 3476.0,
+      "current_price": 3510.0,
       "signal_price": 3409.0,
       "pattern_detail": {
         "start_date": "2026-10-02",
@@ -4868,10 +4858,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3669.0
-        },
         {
           "date": "2026-08-19",
           "close": 3539.0
@@ -5227,6 +5213,10 @@
         {
           "date": "2026-12-29",
           "close": 3476.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3510.0
         }
       ]
     },
@@ -5237,7 +5227,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 613.7000122070312,
+      "current_price": 620.0,
       "signal_price": 581.0999755859375,
       "pattern_detail": {
         "start_date": "2026-11-09",
@@ -5267,10 +5257,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 635.8
-        },
         {
           "date": "2026-08-19",
           "close": 621.8
@@ -5626,6 +5612,10 @@
         {
           "date": "2026-12-29",
           "close": 613.7
+        },
+        {
+          "date": "2026-12-30",
+          "close": 620.0
         }
       ]
     },
@@ -5636,7 +5626,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 725.0,
+      "current_price": 735.7999877929688,
       "signal_price": 704.5999755859375,
       "pattern_detail": {
         "start_date": "2026-08-21",
@@ -5666,10 +5656,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 693.6
-        },
         {
           "date": "2026-08-19",
           "close": 677.9
@@ -6025,6 +6011,10 @@
         {
           "date": "2026-12-29",
           "close": 725.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 735.8
         }
       ]
     },
@@ -6035,7 +6025,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 1953.0,
+      "current_price": 1989.0,
       "signal_price": 1936.0,
       "pattern_detail": {
         "start_date": "2026-08-17",
@@ -6065,10 +6055,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1831.5
-        },
         {
           "date": "2026-08-19",
           "close": 1794.5
@@ -6424,6 +6410,10 @@
         {
           "date": "2026-12-29",
           "close": 1953.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1989.0
         }
       ]
     },
@@ -6434,7 +6424,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 2548.0,
+      "current_price": 2547.0,
       "signal_price": 2474.5,
       "pattern_detail": {
         "start_date": "2026-10-23",
@@ -6464,10 +6454,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2721.5
-        },
         {
           "date": "2026-08-19",
           "close": 2551.0
@@ -6823,6 +6809,10 @@
         {
           "date": "2026-12-29",
           "close": 2548.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2547.0
         }
       ]
     },
@@ -6833,7 +6823,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 1773.5,
+      "current_price": 1780.0,
       "signal_price": 5095.0,
       "pattern_detail": {
         "start_date": "2026-11-06",
@@ -6863,10 +6853,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5490.0
-        },
         {
           "date": "2026-08-19",
           "close": 5420.0
@@ -7222,6 +7208,10 @@
         {
           "date": "2026-12-29",
           "close": 1773.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1780.0
         }
       ]
     },
@@ -7232,7 +7222,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 2310.0,
+      "current_price": 2328.0,
       "signal_price": 2216.0,
       "pattern_detail": {
         "start_date": "2026-07-24",
@@ -7262,10 +7252,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2162.5
-        },
         {
           "date": "2026-08-19",
           "close": 2044.0
@@ -7621,6 +7607,10 @@
         {
           "date": "2026-12-29",
           "close": 2310.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2328.0
         }
       ]
     },
@@ -7631,7 +7621,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 5949.0,
+      "current_price": 6008.0,
       "signal_price": 5840.0,
       "pattern_detail": {
         "start_date": "2026-08-21",
@@ -7661,10 +7651,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5514.0
-        },
         {
           "date": "2026-08-19",
           "close": 5225.0
@@ -8020,6 +8006,10 @@
         {
           "date": "2026-12-29",
           "close": 5949.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6008.0
         }
       ]
     },
@@ -8030,7 +8020,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 6330.0,
+      "current_price": 6275.0,
       "signal_price": 6250.0,
       "pattern_detail": {
         "start_date": "2026-09-02",
@@ -8060,10 +8050,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 6285.0
-        },
         {
           "date": "2026-08-19",
           "close": 6063.0
@@ -8419,6 +8405,10 @@
         {
           "date": "2026-12-29",
           "close": 6330.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6275.0
         }
       ]
     },
@@ -8429,7 +8419,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 1736.5,
+      "current_price": 1700.0,
       "signal_price": 1642.0,
       "pattern_detail": {
         "start_date": "2026-11-06",
@@ -8459,10 +8449,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1983.0
-        },
         {
           "date": "2026-08-19",
           "close": 1930.0
@@ -8818,6 +8804,10 @@
         {
           "date": "2026-12-29",
           "close": 1736.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1700.0
         }
       ]
     },
@@ -8828,7 +8818,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 2970.0,
+      "current_price": 2988.5,
       "signal_price": 2955.0,
       "pattern_detail": {
         "start_date": "2026-09-11",
@@ -8858,10 +8848,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2941.5
-        },
         {
           "date": "2026-08-19",
           "close": 2948.0
@@ -9217,6 +9203,10 @@
         {
           "date": "2026-12-29",
           "close": 2970.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2988.5
         }
       ]
     },
@@ -9227,7 +9217,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 7299.0,
+      "current_price": 7576.0,
       "signal_price": 6985.0,
       "pattern_detail": {
         "start_date": "2026-11-09",
@@ -9257,10 +9247,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 6784.0
-        },
         {
           "date": "2026-08-19",
           "close": 6733.0
@@ -9616,6 +9602,10 @@
         {
           "date": "2026-12-29",
           "close": 7299.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 7576.0
         }
       ]
     },
@@ -9626,7 +9616,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 2467.0,
+      "current_price": 2587.5,
       "signal_price": 6980.0,
       "pattern_detail": {
         "start_date": "2026-11-09",
@@ -9656,10 +9646,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 6881.0
-        },
         {
           "date": "2026-08-19",
           "close": 6966.0
@@ -10015,6 +10001,10 @@
         {
           "date": "2026-12-29",
           "close": 2467.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2587.5
         }
       ]
     },
@@ -10025,7 +10015,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 3368.0,
+      "current_price": 3542.0,
       "signal_price": 3281.0,
       "pattern_detail": {
         "start_date": "2026-11-10",
@@ -10055,10 +10045,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3141.0
-        },
         {
           "date": "2026-08-19",
           "close": 3157.0
@@ -10414,6 +10400,10 @@
         {
           "date": "2026-12-29",
           "close": 3368.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3542.0
         }
       ]
     },
@@ -10424,7 +10414,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 182.39999389648438,
+      "current_price": 187.5,
       "signal_price": 178.10000610351562,
       "pattern_detail": {
         "start_date": "2026-10-02",
@@ -10454,10 +10444,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 160.4
-        },
         {
           "date": "2026-08-19",
           "close": 159.4
@@ -10813,6 +10799,10 @@
         {
           "date": "2026-12-29",
           "close": 182.4
+        },
+        {
+          "date": "2026-12-30",
+          "close": 187.5
         }
       ]
     },
@@ -10823,7 +10813,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 252.1999969482422,
+      "current_price": 258.1000061035156,
       "signal_price": 247.39999389648438,
       "pattern_detail": {
         "start_date": "2026-10-02",
@@ -10853,10 +10843,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 234.0
-        },
         {
           "date": "2026-08-19",
           "close": 232.4
@@ -11212,6 +11198,10 @@
         {
           "date": "2026-12-29",
           "close": 252.2
+        },
+        {
+          "date": "2026-12-30",
+          "close": 258.1
         }
       ]
     },
@@ -11222,7 +11212,7 @@
       "pattern_name_ja": "ダブルボトム",
       "win_rate": 89,
       "direction": "buy",
-      "current_price": 2806.0,
+      "current_price": 2842.0,
       "signal_price": 2775.5,
       "pattern_detail": {
         "start_date": "2026-10-06",
@@ -11252,10 +11242,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2398.5
-        },
         {
           "date": "2026-08-19",
           "close": 2360.0
@@ -11611,6 +11597,10 @@
         {
           "date": "2026-12-29",
           "close": 2806.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2842.0
         }
       ]
     },
@@ -11621,7 +11611,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 1172.0,
+      "current_price": 1173.0,
       "signal_price": 1151.5,
       "pattern_detail": {
         "start_date": "2026-10-30",
@@ -11651,10 +11641,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1296.0
-        },
         {
           "date": "2026-08-19",
           "close": 1285.0
@@ -12010,6 +11996,10 @@
         {
           "date": "2026-12-29",
           "close": 1172.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1173.0
         }
       ]
     },
@@ -12020,7 +12010,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 12880.0,
+      "current_price": 12770.0,
       "signal_price": 12460.0,
       "pattern_detail": {
         "start_date": "2026-10-29",
@@ -12050,10 +12040,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 12695.0
-        },
         {
           "date": "2026-08-19",
           "close": 12195.0
@@ -12409,6 +12395,10 @@
         {
           "date": "2026-12-29",
           "close": 12880.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 12770.0
         }
       ]
     },
@@ -12419,7 +12409,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 2344.5,
+      "current_price": 2347.5,
       "signal_price": 2243.0,
       "pattern_detail": {
         "start_date": "2026-10-27",
@@ -12449,10 +12439,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2339.0
-        },
         {
           "date": "2026-08-19",
           "close": 2229.5
@@ -12808,6 +12794,10 @@
         {
           "date": "2026-12-29",
           "close": 2344.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2347.5
         }
       ]
     },
@@ -12818,7 +12808,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 5329.0,
+      "current_price": 5381.0,
       "signal_price": 5287.0,
       "pattern_detail": {
         "start_date": "2026-10-28",
@@ -12848,10 +12838,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5655.0
-        },
         {
           "date": "2026-08-19",
           "close": 5427.0
@@ -13207,6 +13193,10 @@
         {
           "date": "2026-12-29",
           "close": 5329.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 5381.0
         }
       ]
     },
@@ -13217,7 +13207,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 2282.5,
+      "current_price": 2314.5,
       "signal_price": 2228.0,
       "pattern_detail": {
         "start_date": "2026-10-14",
@@ -13247,10 +13237,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2031.5
-        },
         {
           "date": "2026-08-19",
           "close": 2030.0
@@ -13606,6 +13592,10 @@
         {
           "date": "2026-12-29",
           "close": 2282.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2314.5
         }
       ]
     },
@@ -13616,7 +13606,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 2526.0,
+      "current_price": 2543.5,
       "signal_price": 2600.5,
       "pattern_detail": {
         "start_date": "2026-10-19",
@@ -13646,10 +13636,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2564.0
-        },
         {
           "date": "2026-08-19",
           "close": 2589.5
@@ -14005,6 +13991,10 @@
         {
           "date": "2026-12-29",
           "close": 2526.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2543.5
         }
       ]
     },
@@ -14015,7 +14005,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 3793.0,
+      "current_price": 3721.0,
       "signal_price": 3947.0,
       "pattern_detail": {
         "start_date": "2026-10-26",
@@ -14045,10 +14035,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4473.0
-        },
         {
           "date": "2026-08-19",
           "close": 4750.0
@@ -14404,6 +14390,10 @@
         {
           "date": "2026-12-29",
           "close": 3793.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3721.0
         }
       ]
     },
@@ -14414,7 +14404,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 5949.0,
+      "current_price": 6008.0,
       "signal_price": 5840.0,
       "pattern_detail": {
         "start_date": "2026-09-15",
@@ -14444,10 +14434,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5514.0
-        },
         {
           "date": "2026-08-19",
           "close": 5225.0
@@ -14803,6 +14789,10 @@
         {
           "date": "2026-12-29",
           "close": 5949.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6008.0
         }
       ]
     },
@@ -14813,11 +14803,11 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 3249.0,
+      "current_price": 3239.0,
       "signal_price": 3188.0,
       "pattern_detail": {
         "start_date": "2026-11-18",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-11-18",
@@ -14830,23 +14820,19 @@
             "label": "pole_top"
           },
           {
-            "date": "2026-12-16",
-            "price": 2976.5,
+            "date": "2026-12-17",
+            "price": 3102.0,
             "label": "pennant_mid"
           },
           {
-            "date": "2026-12-29",
-            "price": 3249.0,
+            "date": "2026-12-30",
+            "price": 3239.0,
             "label": "breakout"
           }
         ]
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5040.0
-        },
         {
           "date": "2026-08-19",
           "close": 4843.0
@@ -15202,6 +15188,409 @@
         {
           "date": "2026-12-29",
           "close": 3249.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3239.0
+        }
+      ]
+    },
+    {
+      "ticker": "7733.T",
+      "name": "オリンパス",
+      "pattern": "ascending_pennant",
+      "pattern_name_ja": "上昇ペナント",
+      "win_rate": 86,
+      "direction": "buy",
+      "current_price": 2000.0,
+      "signal_price": 1995.0,
+      "pattern_detail": {
+        "start_date": "2026-11-10",
+        "end_date": "2026-12-30",
+        "key_points": [
+          {
+            "date": "2026-11-10",
+            "price": 1773.5,
+            "label": "pole_base"
+          },
+          {
+            "date": "2026-11-25",
+            "price": 1995.0,
+            "label": "pole_top"
+          },
+          {
+            "date": "2026-12-14",
+            "price": 1974.5,
+            "label": "pennant_mid"
+          },
+          {
+            "date": "2026-12-30",
+            "price": 2000.0,
+            "label": "breakout"
+          }
+        ]
+      },
+      "confidence": "low",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 2131.5
+        },
+        {
+          "date": "2026-08-20",
+          "close": 2187.0
+        },
+        {
+          "date": "2026-08-21",
+          "close": 2168.5
+        },
+        {
+          "date": "2026-08-24",
+          "close": 2160.0
+        },
+        {
+          "date": "2026-08-25",
+          "close": 2166.0
+        },
+        {
+          "date": "2026-08-26",
+          "close": 2133.0
+        },
+        {
+          "date": "2026-08-27",
+          "close": 2141.5
+        },
+        {
+          "date": "2026-08-28",
+          "close": 2149.0
+        },
+        {
+          "date": "2026-08-31",
+          "close": 2105.5
+        },
+        {
+          "date": "2026-09-01",
+          "close": 2129.5
+        },
+        {
+          "date": "2026-09-02",
+          "close": 2085.5
+        },
+        {
+          "date": "2026-09-03",
+          "close": 2068.0
+        },
+        {
+          "date": "2026-09-04",
+          "close": 2061.0
+        },
+        {
+          "date": "2026-09-07",
+          "close": 2017.0
+        },
+        {
+          "date": "2026-09-08",
+          "close": 1965.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 1928.5
+        },
+        {
+          "date": "2026-09-10",
+          "close": 1923.5
+        },
+        {
+          "date": "2026-09-11",
+          "close": 1970.0
+        },
+        {
+          "date": "2026-09-14",
+          "close": 1986.0
+        },
+        {
+          "date": "2026-09-15",
+          "close": 1975.0
+        },
+        {
+          "date": "2026-09-16",
+          "close": 1985.0
+        },
+        {
+          "date": "2026-09-17",
+          "close": 2024.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 2005.0
+        },
+        {
+          "date": "2026-09-24",
+          "close": 1995.0
+        },
+        {
+          "date": "2026-09-25",
+          "close": 2024.0
+        },
+        {
+          "date": "2026-09-28",
+          "close": 2020.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 2026.5
+        },
+        {
+          "date": "2026-09-30",
+          "close": 2014.5
+        },
+        {
+          "date": "2026-10-01",
+          "close": 2008.5
+        },
+        {
+          "date": "2026-10-02",
+          "close": 1958.0
+        },
+        {
+          "date": "2026-10-05",
+          "close": 1955.0
+        },
+        {
+          "date": "2026-10-06",
+          "close": 2010.0
+        },
+        {
+          "date": "2026-10-07",
+          "close": 2000.0
+        },
+        {
+          "date": "2026-10-08",
+          "close": 1990.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 2000.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 2032.5
+        },
+        {
+          "date": "2026-10-14",
+          "close": 1759.0
+        },
+        {
+          "date": "2026-10-15",
+          "close": 1721.0
+        },
+        {
+          "date": "2026-10-16",
+          "close": 1690.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 1685.0
+        },
+        {
+          "date": "2026-10-20",
+          "close": 1730.0
+        },
+        {
+          "date": "2026-10-21",
+          "close": 1698.5
+        },
+        {
+          "date": "2026-10-22",
+          "close": 1683.0
+        },
+        {
+          "date": "2026-10-23",
+          "close": 1719.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 1751.5
+        },
+        {
+          "date": "2026-10-27",
+          "close": 1750.0
+        },
+        {
+          "date": "2026-10-28",
+          "close": 1753.0
+        },
+        {
+          "date": "2026-10-29",
+          "close": 1769.0
+        },
+        {
+          "date": "2026-10-30",
+          "close": 1742.0
+        },
+        {
+          "date": "2026-11-02",
+          "close": 1736.0
+        },
+        {
+          "date": "2026-11-04",
+          "close": 1730.0
+        },
+        {
+          "date": "2026-11-05",
+          "close": 1845.5
+        },
+        {
+          "date": "2026-11-06",
+          "close": 1743.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 1782.5
+        },
+        {
+          "date": "2026-11-10",
+          "close": 1773.5
+        },
+        {
+          "date": "2026-11-11",
+          "close": 1752.5
+        },
+        {
+          "date": "2026-11-12",
+          "close": 1790.5
+        },
+        {
+          "date": "2026-11-13",
+          "close": 1776.0
+        },
+        {
+          "date": "2026-11-16",
+          "close": 1792.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 1792.0
+        },
+        {
+          "date": "2026-11-18",
+          "close": 1798.0
+        },
+        {
+          "date": "2026-11-19",
+          "close": 1848.5
+        },
+        {
+          "date": "2026-11-20",
+          "close": 1833.0
+        },
+        {
+          "date": "2026-11-24",
+          "close": 1904.0
+        },
+        {
+          "date": "2026-11-25",
+          "close": 1995.0
+        },
+        {
+          "date": "2026-11-26",
+          "close": 1966.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 1951.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 1943.5
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1958.0
+        },
+        {
+          "date": "2026-12-02",
+          "close": 1969.5
+        },
+        {
+          "date": "2026-12-03",
+          "close": 2004.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2001.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2011.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1988.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 2005.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 1964.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1960.0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 1974.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1971.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1983.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 1971.5
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1985.5
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1988.0
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1996.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1976.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2000.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1997.5
+        },
+        {
+          "date": "2026-12-28",
+          "close": 1992.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1985.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2000.0
         }
       ]
     },
@@ -15212,7 +15601,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 1347.5,
+      "current_price": 1335.5,
       "signal_price": 1361.0,
       "pattern_detail": {
         "start_date": "2026-10-21",
@@ -15242,10 +15631,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1303.5
-        },
         {
           "date": "2026-08-19",
           "close": 1282.0
@@ -15601,6 +15986,10 @@
         {
           "date": "2026-12-29",
           "close": 1347.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1335.5
         }
       ]
     },
@@ -15611,7 +16000,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 9548.0,
+      "current_price": 9707.0,
       "signal_price": 8880.0,
       "pattern_detail": {
         "start_date": "2026-10-08",
@@ -15641,10 +16030,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 8760.0
-        },
         {
           "date": "2026-08-19",
           "close": 8577.0
@@ -16000,6 +16385,409 @@
         {
           "date": "2026-12-29",
           "close": 9548.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 9707.0
+        }
+      ]
+    },
+    {
+      "ticker": "8001.T",
+      "name": "伊藤忠商事",
+      "pattern": "ascending_pennant",
+      "pattern_name_ja": "上昇ペナント",
+      "win_rate": 86,
+      "direction": "buy",
+      "current_price": 2393.0,
+      "signal_price": 2370.5,
+      "pattern_detail": {
+        "start_date": "2026-10-09",
+        "end_date": "2026-12-30",
+        "key_points": [
+          {
+            "date": "2026-10-09",
+            "price": 2155.0,
+            "label": "pole_base"
+          },
+          {
+            "date": "2026-10-26",
+            "price": 2370.5,
+            "label": "pole_top"
+          },
+          {
+            "date": "2026-11-13",
+            "price": 2412.0,
+            "label": "pennant_mid"
+          },
+          {
+            "date": "2026-12-30",
+            "price": 2393.0,
+            "label": "breakout"
+          }
+        ]
+      },
+      "confidence": "low",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 1977.0
+        },
+        {
+          "date": "2026-08-20",
+          "close": 2004.0
+        },
+        {
+          "date": "2026-08-21",
+          "close": 2080.0
+        },
+        {
+          "date": "2026-08-24",
+          "close": 2117.5
+        },
+        {
+          "date": "2026-08-25",
+          "close": 2118.0
+        },
+        {
+          "date": "2026-08-26",
+          "close": 2138.0
+        },
+        {
+          "date": "2026-08-27",
+          "close": 2105.0
+        },
+        {
+          "date": "2026-08-28",
+          "close": 2116.5
+        },
+        {
+          "date": "2026-08-31",
+          "close": 2108.0
+        },
+        {
+          "date": "2026-09-01",
+          "close": 2148.5
+        },
+        {
+          "date": "2026-09-02",
+          "close": 2157.0
+        },
+        {
+          "date": "2026-09-03",
+          "close": 2212.0
+        },
+        {
+          "date": "2026-09-04",
+          "close": 2204.0
+        },
+        {
+          "date": "2026-09-07",
+          "close": 2264.5
+        },
+        {
+          "date": "2026-09-08",
+          "close": 2277.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 2299.0
+        },
+        {
+          "date": "2026-09-10",
+          "close": 2283.0
+        },
+        {
+          "date": "2026-09-11",
+          "close": 2294.0
+        },
+        {
+          "date": "2026-09-14",
+          "close": 2340.5
+        },
+        {
+          "date": "2026-09-15",
+          "close": 2321.0
+        },
+        {
+          "date": "2026-09-16",
+          "close": 2322.5
+        },
+        {
+          "date": "2026-09-17",
+          "close": 2370.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 2306.5
+        },
+        {
+          "date": "2026-09-24",
+          "close": 2220.5
+        },
+        {
+          "date": "2026-09-25",
+          "close": 2211.0
+        },
+        {
+          "date": "2026-09-28",
+          "close": 2204.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 2158.0
+        },
+        {
+          "date": "2026-09-30",
+          "close": 2207.5
+        },
+        {
+          "date": "2026-10-01",
+          "close": 2202.5
+        },
+        {
+          "date": "2026-10-02",
+          "close": 2175.5
+        },
+        {
+          "date": "2026-10-05",
+          "close": 2197.5
+        },
+        {
+          "date": "2026-10-06",
+          "close": 2183.0
+        },
+        {
+          "date": "2026-10-07",
+          "close": 2161.5
+        },
+        {
+          "date": "2026-10-08",
+          "close": 2138.5
+        },
+        {
+          "date": "2026-10-09",
+          "close": 2155.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 2219.0
+        },
+        {
+          "date": "2026-10-14",
+          "close": 2232.0
+        },
+        {
+          "date": "2026-10-15",
+          "close": 2221.0
+        },
+        {
+          "date": "2026-10-16",
+          "close": 2284.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 2320.0
+        },
+        {
+          "date": "2026-10-20",
+          "close": 2298.0
+        },
+        {
+          "date": "2026-10-21",
+          "close": 2304.0
+        },
+        {
+          "date": "2026-10-22",
+          "close": 2327.0
+        },
+        {
+          "date": "2026-10-23",
+          "close": 2301.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 2370.5
+        },
+        {
+          "date": "2026-10-27",
+          "close": 2366.0
+        },
+        {
+          "date": "2026-10-28",
+          "close": 2311.0
+        },
+        {
+          "date": "2026-10-29",
+          "close": 2321.5
+        },
+        {
+          "date": "2026-10-30",
+          "close": 2326.5
+        },
+        {
+          "date": "2026-11-02",
+          "close": 2271.0
+        },
+        {
+          "date": "2026-11-04",
+          "close": 2271.0
+        },
+        {
+          "date": "2026-11-05",
+          "close": 2395.5
+        },
+        {
+          "date": "2026-11-06",
+          "close": 2241.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 2350.0
+        },
+        {
+          "date": "2026-11-10",
+          "close": 2356.0
+        },
+        {
+          "date": "2026-11-11",
+          "close": 2374.5
+        },
+        {
+          "date": "2026-11-12",
+          "close": 2412.5
+        },
+        {
+          "date": "2026-11-13",
+          "close": 2412.0
+        },
+        {
+          "date": "2026-11-16",
+          "close": 2396.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 2334.0
+        },
+        {
+          "date": "2026-11-18",
+          "close": 2318.0
+        },
+        {
+          "date": "2026-11-19",
+          "close": 2291.0
+        },
+        {
+          "date": "2026-11-20",
+          "close": 2248.0
+        },
+        {
+          "date": "2026-11-24",
+          "close": 2216.5
+        },
+        {
+          "date": "2026-11-25",
+          "close": 2268.0
+        },
+        {
+          "date": "2026-11-26",
+          "close": 2273.0
+        },
+        {
+          "date": "2026-11-27",
+          "close": 2305.5
+        },
+        {
+          "date": "2026-11-30",
+          "close": 2321.5
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2359.0
+        },
+        {
+          "date": "2026-12-02",
+          "close": 2349.5
+        },
+        {
+          "date": "2026-12-03",
+          "close": 2360.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2356.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2328.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2284.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 2287.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 2312.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 2244.5
+        },
+        {
+          "date": "2026-12-14",
+          "close": 2256.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2245.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 2189.5
+        },
+        {
+          "date": "2026-12-17",
+          "close": 2214.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 2259.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 2342.5
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2361.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2333.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2334.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2330.5
+        },
+        {
+          "date": "2026-12-28",
+          "close": 2353.5
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2370.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2393.0
         }
       ]
     },
@@ -16010,7 +16798,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 1650.0,
+      "current_price": 1659.5,
       "signal_price": 1623.0,
       "pattern_detail": {
         "start_date": "2026-10-15",
@@ -16040,10 +16828,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1444.5
-        },
         {
           "date": "2026-08-19",
           "close": 1447.0
@@ -16399,6 +17183,10 @@
         {
           "date": "2026-12-29",
           "close": 1650.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1659.5
         }
       ]
     },
@@ -16409,7 +17197,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 1550.5,
+      "current_price": 1562.0,
       "signal_price": 1544.0,
       "pattern_detail": {
         "start_date": "2026-10-30",
@@ -16439,10 +17227,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1289.5
-        },
         {
           "date": "2026-08-19",
           "close": 1303.0
@@ -16798,6 +17582,10 @@
         {
           "date": "2026-12-29",
           "close": 1550.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1562.0
         }
       ]
     },
@@ -16808,7 +17596,7 @@
       "pattern_name_ja": "上昇ペナント",
       "win_rate": 86,
       "direction": "buy",
-      "current_price": 2691.5,
+      "current_price": 2707.5,
       "signal_price": 2574.5,
       "pattern_detail": {
         "start_date": "2026-10-29",
@@ -16838,10 +17626,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2850.0
-        },
         {
           "date": "2026-08-19",
           "close": 2797.5
@@ -17197,6 +17981,10 @@
         {
           "date": "2026-12-29",
           "close": 2691.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2707.5
         }
       ]
     },
@@ -17207,11 +17995,11 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 5957.0,
+      "current_price": 5987.0,
       "signal_price": 5659.0,
       "pattern_detail": {
         "start_date": "2026-09-01",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-09-01",
@@ -17234,18 +18022,14 @@
             "label": "handle_low"
           },
           {
-            "date": "2026-12-29",
-            "price": 5957.0,
+            "date": "2026-12-30",
+            "price": 5987.0,
             "label": "breakout"
           }
         ]
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5317.0
-        },
         {
           "date": "2026-08-19",
           "close": 5192.0
@@ -17601,6 +18385,10 @@
         {
           "date": "2026-12-29",
           "close": 5957.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 5987.0
         }
       ]
     },
@@ -17611,7 +18399,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 3620.0,
+      "current_price": 3618.0,
       "signal_price": 3429.0,
       "pattern_detail": {
         "start_date": "2026-07-06",
@@ -17646,10 +18434,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3012.0
-        },
         {
           "date": "2026-08-19",
           "close": 2902.0
@@ -18005,6 +18789,10 @@
         {
           "date": "2026-12-29",
           "close": 3620.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3618.0
         }
       ]
     },
@@ -18015,7 +18803,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 2559.0,
+      "current_price": 2552.5,
       "signal_price": 2385.5,
       "pattern_detail": {
         "start_date": "2026-07-29",
@@ -18050,10 +18838,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2141.5
-        },
         {
           "date": "2026-08-19",
           "close": 2152.0
@@ -18409,6 +19193,10 @@
         {
           "date": "2026-12-29",
           "close": 2559.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2552.5
         }
       ]
     },
@@ -18419,11 +19207,11 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 2282.5,
+      "current_price": 2314.5,
       "signal_price": 2252.25,
       "pattern_detail": {
         "start_date": "2026-07-29",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-07-29",
@@ -18446,18 +19234,14 @@
             "label": "handle_low"
           },
           {
-            "date": "2026-12-29",
-            "price": 2282.5,
+            "date": "2026-12-30",
+            "price": 2314.5,
             "label": "breakout"
           }
         ]
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2031.5
-        },
         {
           "date": "2026-08-19",
           "close": 2030.0
@@ -18813,6 +19597,10 @@
         {
           "date": "2026-12-29",
           "close": 2282.5
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2314.5
         }
       ]
     },
@@ -18823,7 +19611,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 2749.0,
+      "current_price": 2747.5,
       "signal_price": 2684.5,
       "pattern_detail": {
         "start_date": "2026-08-14",
@@ -18858,10 +19646,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2578.0
-        },
         {
           "date": "2026-08-19",
           "close": 2472.0
@@ -19217,6 +20001,10 @@
         {
           "date": "2026-12-29",
           "close": 2749.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2747.5
         }
       ]
     },
@@ -19227,11 +20015,11 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 3015.0,
+      "current_price": 3067.0,
       "signal_price": 2959.75,
       "pattern_detail": {
         "start_date": "2026-07-28",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-07-28",
@@ -19254,18 +20042,14 @@
             "label": "handle_low"
           },
           {
-            "date": "2026-12-29",
-            "price": 3015.0,
+            "date": "2026-12-30",
+            "price": 3067.0,
             "label": "breakout"
           }
         ]
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2700.0
-        },
         {
           "date": "2026-08-19",
           "close": 2729.0
@@ -19621,6 +20405,10 @@
         {
           "date": "2026-12-29",
           "close": 3015.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3067.0
         }
       ]
     },
@@ -19631,7 +20419,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 4324.0,
+      "current_price": 4356.0,
       "signal_price": 4370.0,
       "pattern_detail": {
         "start_date": "2026-08-10",
@@ -19666,10 +20454,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4074.0
-        },
         {
           "date": "2026-08-19",
           "close": 4011.0
@@ -20025,6 +20809,10 @@
         {
           "date": "2026-12-29",
           "close": 4324.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4356.0
         }
       ]
     },
@@ -20035,7 +20823,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 725.0,
+      "current_price": 735.7999877929688,
       "signal_price": 701.0499877929688,
       "pattern_detail": {
         "start_date": "2026-08-07",
@@ -20070,10 +20858,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 693.6
-        },
         {
           "date": "2026-08-19",
           "close": 677.9
@@ -20429,6 +21213,10 @@
         {
           "date": "2026-12-29",
           "close": 725.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 735.8
         }
       ]
     },
@@ -20439,11 +21227,11 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 1953.0,
+      "current_price": 1989.0,
       "signal_price": 1869.0,
       "pattern_detail": {
         "start_date": "2026-07-29",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-07-29",
@@ -20466,18 +21254,14 @@
             "label": "handle_low"
           },
           {
-            "date": "2026-12-29",
-            "price": 1953.0,
+            "date": "2026-12-30",
+            "price": 1989.0,
             "label": "breakout"
           }
         ]
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1831.5
-        },
         {
           "date": "2026-08-19",
           "close": 1794.5
@@ -20833,6 +21617,10 @@
         {
           "date": "2026-12-29",
           "close": 1953.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1989.0
         }
       ]
     },
@@ -20843,11 +21631,11 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 5949.0,
+      "current_price": 6008.0,
       "signal_price": 5767.5,
       "pattern_detail": {
         "start_date": "2026-08-14",
-        "end_date": "2026-12-29",
+        "end_date": "2026-12-30",
         "key_points": [
           {
             "date": "2026-08-14",
@@ -20870,18 +21658,14 @@
             "label": "handle_low"
           },
           {
-            "date": "2026-12-29",
-            "price": 5949.0,
+            "date": "2026-12-30",
+            "price": 6008.0,
             "label": "breakout"
           }
         ]
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 5514.0
-        },
         {
           "date": "2026-08-19",
           "close": 5225.0
@@ -21237,6 +22021,10 @@
         {
           "date": "2026-12-29",
           "close": 5949.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6008.0
         }
       ]
     },
@@ -21247,7 +22035,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 2928.0,
+      "current_price": 2961.0,
       "signal_price": 2865.75,
       "pattern_detail": {
         "start_date": "2026-07-29",
@@ -21282,10 +22070,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2588.5
-        },
         {
           "date": "2026-08-19",
           "close": 2518.5
@@ -21641,6 +22425,10 @@
         {
           "date": "2026-12-29",
           "close": 2928.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2961.0
         }
       ]
     },
@@ -21651,7 +22439,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 4966.0,
+      "current_price": 4959.0,
       "signal_price": 4849.5,
       "pattern_detail": {
         "start_date": "2026-07-21",
@@ -21686,10 +22474,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4643.0
-        },
         {
           "date": "2026-08-19",
           "close": 4648.0
@@ -22045,6 +22829,10 @@
         {
           "date": "2026-12-29",
           "close": 4966.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4959.0
         }
       ]
     },
@@ -22055,7 +22843,7 @@
       "pattern_name_ja": "カップウィズハンドル",
       "win_rate": 84,
       "direction": "buy",
-      "current_price": 4368.0,
+      "current_price": 4384.0,
       "signal_price": 4317.0,
       "pattern_detail": {
         "start_date": "2026-07-07",
@@ -22090,10 +22878,6 @@
       },
       "confidence": "high",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 3601.0
-        },
         {
           "date": "2026-08-19",
           "close": 3614.0
@@ -22449,6 +23233,10 @@
         {
           "date": "2026-12-29",
           "close": 4368.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4384.0
         }
       ]
     },
@@ -22459,7 +23247,7 @@
       "pattern_name_ja": "トリプルボトム",
       "win_rate": 82,
       "direction": "buy",
-      "current_price": 2970.0,
+      "current_price": 2988.5,
       "signal_price": 2955.0,
       "pattern_detail": {
         "start_date": "2026-10-02",
@@ -22494,10 +23282,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2941.5
-        },
         {
           "date": "2026-08-19",
           "close": 2948.0
@@ -22853,410 +23637,818 @@
         {
           "date": "2026-12-29",
           "close": 2970.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2988.5
         }
       ]
     },
     {
-      "ticker": "9434.T",
-      "name": "ソフトバンク",
+      "ticker": "8630.T",
+      "name": "SONPOHD",
       "pattern": "rising_wedge",
       "pattern_name_ja": "上昇ウェッジ",
       "win_rate": 77,
       "direction": "buy",
-      "current_price": 252.1999969482422,
-      "signal_price": 249.25494921443106,
+      "current_price": 7467.0,
+      "signal_price": 7439.1788427819965,
       "pattern_detail": {
-        "start_date": "2026-06-30",
-        "end_date": "2026-12-22",
+        "start_date": "2026-09-10",
+        "end_date": "2026-12-30",
         "key_points": [
           {
-            "date": "2026-07-29",
-            "price": 235.8999938964844,
+            "date": "2026-09-17",
+            "price": 6994.0,
             "label": "upper_start"
           },
           {
-            "date": "2026-07-01",
-            "price": 206.3999938964844,
+            "date": "2026-10-02",
+            "price": 6523.0,
             "label": "lower_start"
           },
           {
-            "date": "2026-09-17",
-            "price": 251.6000061035156,
+            "date": "2026-12-04",
+            "price": 7367.0,
             "label": "upper_end"
           },
           {
-            "date": "2026-08-04",
-            "price": 220.3999938964844,
+            "date": "2026-11-19",
+            "price": 6856.0,
             "label": "lower_end"
           },
           {
-            "date": "2026-12-22",
-            "price": 251.39999389648438,
+            "date": "2026-12-30",
+            "price": 7467.0,
             "label": "breakout"
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "ohlcv": [
         {
-          "date": "2026-08-18",
-          "close": 234.0
-        },
-        {
           "date": "2026-08-19",
-          "close": 232.4
+          "close": 6588.0
         },
         {
           "date": "2026-08-20",
-          "close": 233.1
+          "close": 6635.0
         },
         {
           "date": "2026-08-21",
-          "close": 233.8
+          "close": 6757.0
         },
         {
           "date": "2026-08-24",
-          "close": 235.0
+          "close": 6708.0
         },
         {
           "date": "2026-08-25",
-          "close": 239.3
+          "close": 6803.0
         },
         {
           "date": "2026-08-26",
-          "close": 239.5
+          "close": 6873.0
         },
         {
           "date": "2026-08-27",
-          "close": 237.5
+          "close": 6850.0
         },
         {
           "date": "2026-08-28",
-          "close": 237.7
+          "close": 6861.0
         },
         {
           "date": "2026-08-31",
-          "close": 237.1
+          "close": 6850.0
         },
         {
           "date": "2026-09-01",
-          "close": 241.1
+          "close": 6913.0
         },
         {
           "date": "2026-09-02",
-          "close": 241.3
+          "close": 6868.0
         },
         {
           "date": "2026-09-03",
-          "close": 237.6
+          "close": 6885.0
         },
         {
           "date": "2026-09-04",
-          "close": 239.2
+          "close": 6856.0
         },
         {
           "date": "2026-09-07",
-          "close": 238.6
+          "close": 6782.0
         },
         {
           "date": "2026-09-08",
-          "close": 241.0
+          "close": 6647.0
         },
         {
           "date": "2026-09-09",
-          "close": 239.2
+          "close": 6578.0
         },
         {
           "date": "2026-09-10",
-          "close": 243.2
+          "close": 6648.0
         },
         {
           "date": "2026-09-11",
-          "close": 246.9
+          "close": 6774.0
         },
         {
           "date": "2026-09-14",
-          "close": 250.8
+          "close": 6968.0
         },
         {
           "date": "2026-09-15",
-          "close": 250.6
+          "close": 6800.0
         },
         {
           "date": "2026-09-16",
-          "close": 248.8
+          "close": 6851.0
         },
         {
           "date": "2026-09-17",
-          "close": 251.6
+          "close": 6994.0
         },
         {
           "date": "2026-09-18",
-          "close": 248.1
+          "close": 6891.0
         },
         {
           "date": "2026-09-24",
-          "close": 246.3
+          "close": 6768.0
         },
         {
           "date": "2026-09-25",
-          "close": 245.9
+          "close": 6888.0
         },
         {
           "date": "2026-09-28",
-          "close": 240.1
+          "close": 6809.0
         },
         {
           "date": "2026-09-29",
-          "close": 239.5
+          "close": 6645.0
         },
         {
           "date": "2026-09-30",
-          "close": 241.1
+          "close": 6702.0
         },
         {
           "date": "2026-10-01",
-          "close": 240.8
+          "close": 6620.0
         },
         {
           "date": "2026-10-02",
-          "close": 237.4
+          "close": 6523.0
         },
         {
           "date": "2026-10-05",
-          "close": 238.5
+          "close": 6575.0
         },
         {
           "date": "2026-10-06",
-          "close": 239.6
+          "close": 6652.0
         },
         {
           "date": "2026-10-07",
-          "close": 240.7
+          "close": 6561.0
         },
         {
           "date": "2026-10-08",
-          "close": 241.3
+          "close": 6545.0
         },
         {
           "date": "2026-10-09",
-          "close": 242.0
+          "close": 6567.0
         },
         {
           "date": "2026-10-13",
-          "close": 243.0
+          "close": 6764.0
         },
         {
           "date": "2026-10-14",
-          "close": 241.8
+          "close": 6719.0
         },
         {
           "date": "2026-10-15",
-          "close": 242.7
+          "close": 6754.0
         },
         {
           "date": "2026-10-16",
-          "close": 244.7
+          "close": 6896.0
         },
         {
           "date": "2026-10-19",
-          "close": 246.3
+          "close": 6968.0
         },
         {
           "date": "2026-10-20",
-          "close": 247.2
+          "close": 6793.0
         },
         {
           "date": "2026-10-21",
-          "close": 246.6
+          "close": 6929.0
         },
         {
           "date": "2026-10-22",
-          "close": 246.6
+          "close": 6994.0
         },
         {
           "date": "2026-10-23",
-          "close": 237.4
+          "close": 7038.0
         },
         {
           "date": "2026-10-26",
-          "close": 237.4
+          "close": 7154.0
         },
         {
           "date": "2026-10-27",
-          "close": 233.3
+          "close": 7155.0
         },
         {
           "date": "2026-10-28",
-          "close": 230.7
+          "close": 6929.0
         },
         {
           "date": "2026-10-29",
-          "close": 232.7
+          "close": 7006.0
         },
         {
           "date": "2026-10-30",
-          "close": 234.2
+          "close": 7096.0
         },
         {
           "date": "2026-11-02",
-          "close": 234.9
+          "close": 7083.0
         },
         {
           "date": "2026-11-04",
-          "close": 233.3
+          "close": 7147.0
         },
         {
           "date": "2026-11-05",
-          "close": 244.1
+          "close": 7296.0
         },
         {
           "date": "2026-11-06",
-          "close": 235.4
+          "close": 6770.0
         },
         {
           "date": "2026-11-09",
-          "close": 238.4
+          "close": 7085.0
         },
         {
           "date": "2026-11-10",
-          "close": 233.8
+          "close": 7164.0
         },
         {
           "date": "2026-11-11",
-          "close": 233.9
+          "close": 7160.0
         },
         {
           "date": "2026-11-12",
-          "close": 237.4
+          "close": 7200.0
         },
         {
           "date": "2026-11-13",
-          "close": 240.1
+          "close": 7290.0
         },
         {
           "date": "2026-11-16",
-          "close": 242.8
+          "close": 7320.0
         },
         {
           "date": "2026-11-17",
-          "close": 244.8
+          "close": 7152.0
         },
         {
           "date": "2026-11-18",
-          "close": 245.9
+          "close": 7057.0
         },
         {
           "date": "2026-11-19",
-          "close": 247.4
+          "close": 6856.0
         },
         {
           "date": "2026-11-20",
-          "close": 244.1
+          "close": 6994.0
         },
         {
           "date": "2026-11-24",
-          "close": 238.0
+          "close": 7146.0
         },
         {
           "date": "2026-11-25",
-          "close": 237.9
+          "close": 7242.0
         },
         {
           "date": "2026-11-26",
-          "close": 234.8
+          "close": 7147.0
         },
         {
           "date": "2026-11-27",
-          "close": 234.3
+          "close": 7212.0
         },
         {
           "date": "2026-11-30",
-          "close": 232.8
+          "close": 7223.0
         },
         {
           "date": "2026-12-01",
-          "close": 234.7
+          "close": 7304.0
         },
         {
           "date": "2026-12-02",
-          "close": 234.6
+          "close": 7240.0
         },
         {
           "date": "2026-12-03",
-          "close": 237.7
+          "close": 7238.0
         },
         {
           "date": "2026-12-04",
-          "close": 240.8
+          "close": 7367.0
         },
         {
           "date": "2026-12-07",
-          "close": 240.8
+          "close": 7299.0
         },
         {
           "date": "2026-12-08",
-          "close": 241.0
+          "close": 7268.0
         },
         {
           "date": "2026-12-09",
-          "close": 244.1
+          "close": 7245.0
         },
         {
           "date": "2026-12-10",
-          "close": 241.7
+          "close": 7275.0
         },
         {
           "date": "2026-12-11",
-          "close": 244.6
+          "close": 7128.0
         },
         {
           "date": "2026-12-14",
-          "close": 244.6
+          "close": 6888.0
         },
         {
           "date": "2026-12-15",
-          "close": 245.4
+          "close": 6795.0
         },
         {
           "date": "2026-12-16",
-          "close": 241.0
+          "close": 6728.0
         },
         {
           "date": "2026-12-17",
-          "close": 243.9
+          "close": 6811.0
         },
         {
           "date": "2026-12-18",
-          "close": 245.9
+          "close": 6905.0
         },
         {
           "date": "2026-12-21",
-          "close": 249.2
+          "close": 7054.0
         },
         {
           "date": "2026-12-22",
-          "close": 251.4
+          "close": 7160.0
         },
         {
           "date": "2026-12-23",
-          "close": 250.9
+          "close": 7076.0
         },
         {
           "date": "2026-12-24",
-          "close": 251.8
+          "close": 7096.0
         },
         {
           "date": "2026-12-25",
-          "close": 252.0
+          "close": 7151.0
         },
         {
           "date": "2026-12-28",
-          "close": 253.0
+          "close": 7211.0
         },
         {
           "date": "2026-12-29",
-          "close": 252.2
+          "close": 7316.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 7467.0
+        }
+      ]
+    },
+    {
+      "ticker": "9432.T",
+      "name": "NTT",
+      "pattern": "rising_wedge",
+      "pattern_name_ja": "上昇ウェッジ",
+      "win_rate": 77,
+      "direction": "buy",
+      "current_price": 187.5,
+      "signal_price": 180.99852690782132,
+      "pattern_detail": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-12-25",
+        "key_points": [
+          {
+            "date": "2026-07-29",
+            "price": 160.3000030517578,
+            "label": "upper_start"
+          },
+          {
+            "date": "2026-07-23",
+            "price": 149.6999969482422,
+            "label": "lower_start"
+          },
+          {
+            "date": "2026-09-17",
+            "price": 180.0,
+            "label": "upper_end"
+          },
+          {
+            "date": "2026-09-07",
+            "price": 168.8000030517578,
+            "label": "lower_end"
+          },
+          {
+            "date": "2026-12-25",
+            "price": 182.5,
+            "label": "breakout"
+          }
+        ]
+      },
+      "confidence": "low",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 159.4
+        },
+        {
+          "date": "2026-08-20",
+          "close": 161.4
+        },
+        {
+          "date": "2026-08-21",
+          "close": 166.1
+        },
+        {
+          "date": "2026-08-24",
+          "close": 166.5
+        },
+        {
+          "date": "2026-08-25",
+          "close": 169.2
+        },
+        {
+          "date": "2026-08-26",
+          "close": 169.6
+        },
+        {
+          "date": "2026-08-27",
+          "close": 168.2
+        },
+        {
+          "date": "2026-08-28",
+          "close": 168.6
+        },
+        {
+          "date": "2026-08-31",
+          "close": 172.5
+        },
+        {
+          "date": "2026-09-01",
+          "close": 175.6
+        },
+        {
+          "date": "2026-09-02",
+          "close": 175.2
+        },
+        {
+          "date": "2026-09-03",
+          "close": 173.2
+        },
+        {
+          "date": "2026-09-04",
+          "close": 172.6
+        },
+        {
+          "date": "2026-09-07",
+          "close": 168.8
+        },
+        {
+          "date": "2026-09-08",
+          "close": 172.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 172.2
+        },
+        {
+          "date": "2026-09-10",
+          "close": 175.2
+        },
+        {
+          "date": "2026-09-11",
+          "close": 175.7
+        },
+        {
+          "date": "2026-09-14",
+          "close": 178.3
+        },
+        {
+          "date": "2026-09-15",
+          "close": 178.1
+        },
+        {
+          "date": "2026-09-16",
+          "close": 177.1
+        },
+        {
+          "date": "2026-09-17",
+          "close": 180.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 177.3
+        },
+        {
+          "date": "2026-09-24",
+          "close": 174.9
+        },
+        {
+          "date": "2026-09-25",
+          "close": 176.1
+        },
+        {
+          "date": "2026-09-28",
+          "close": 172.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 171.3
+        },
+        {
+          "date": "2026-09-30",
+          "close": 171.6
+        },
+        {
+          "date": "2026-10-01",
+          "close": 170.3
+        },
+        {
+          "date": "2026-10-02",
+          "close": 169.9
+        },
+        {
+          "date": "2026-10-05",
+          "close": 170.0
+        },
+        {
+          "date": "2026-10-06",
+          "close": 170.1
+        },
+        {
+          "date": "2026-10-07",
+          "close": 172.1
+        },
+        {
+          "date": "2026-10-08",
+          "close": 172.1
+        },
+        {
+          "date": "2026-10-09",
+          "close": 172.9
+        },
+        {
+          "date": "2026-10-13",
+          "close": 173.3
+        },
+        {
+          "date": "2026-10-14",
+          "close": 172.5
+        },
+        {
+          "date": "2026-10-15",
+          "close": 173.3
+        },
+        {
+          "date": "2026-10-16",
+          "close": 174.5
+        },
+        {
+          "date": "2026-10-19",
+          "close": 175.1
+        },
+        {
+          "date": "2026-10-20",
+          "close": 177.1
+        },
+        {
+          "date": "2026-10-21",
+          "close": 176.2
+        },
+        {
+          "date": "2026-10-22",
+          "close": 178.1
+        },
+        {
+          "date": "2026-10-23",
+          "close": 174.8
+        },
+        {
+          "date": "2026-10-26",
+          "close": 176.4
+        },
+        {
+          "date": "2026-10-27",
+          "close": 174.0
+        },
+        {
+          "date": "2026-10-28",
+          "close": 171.9
+        },
+        {
+          "date": "2026-10-29",
+          "close": 171.5
+        },
+        {
+          "date": "2026-10-30",
+          "close": 173.3
+        },
+        {
+          "date": "2026-11-02",
+          "close": 174.5
+        },
+        {
+          "date": "2026-11-04",
+          "close": 164.0
+        },
+        {
+          "date": "2026-11-05",
+          "close": 164.9
+        },
+        {
+          "date": "2026-11-06",
+          "close": 160.2
+        },
+        {
+          "date": "2026-11-09",
+          "close": 165.2
+        },
+        {
+          "date": "2026-11-10",
+          "close": 164.5
+        },
+        {
+          "date": "2026-11-11",
+          "close": 162.2
+        },
+        {
+          "date": "2026-11-12",
+          "close": 167.5
+        },
+        {
+          "date": "2026-11-13",
+          "close": 168.4
+        },
+        {
+          "date": "2026-11-16",
+          "close": 168.6
+        },
+        {
+          "date": "2026-11-17",
+          "close": 169.9
+        },
+        {
+          "date": "2026-11-18",
+          "close": 170.2
+        },
+        {
+          "date": "2026-11-19",
+          "close": 168.9
+        },
+        {
+          "date": "2026-11-20",
+          "close": 167.7
+        },
+        {
+          "date": "2026-11-24",
+          "close": 166.2
+        },
+        {
+          "date": "2026-11-25",
+          "close": 168.0
+        },
+        {
+          "date": "2026-11-26",
+          "close": 169.3
+        },
+        {
+          "date": "2026-11-27",
+          "close": 168.7
+        },
+        {
+          "date": "2026-11-30",
+          "close": 169.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 168.5
+        },
+        {
+          "date": "2026-12-02",
+          "close": 167.8
+        },
+        {
+          "date": "2026-12-03",
+          "close": 169.6
+        },
+        {
+          "date": "2026-12-04",
+          "close": 173.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 173.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 173.4
+        },
+        {
+          "date": "2026-12-09",
+          "close": 175.7
+        },
+        {
+          "date": "2026-12-10",
+          "close": 174.9
+        },
+        {
+          "date": "2026-12-11",
+          "close": 175.7
+        },
+        {
+          "date": "2026-12-14",
+          "close": 176.6
+        },
+        {
+          "date": "2026-12-15",
+          "close": 175.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 173.3
+        },
+        {
+          "date": "2026-12-17",
+          "close": 173.1
+        },
+        {
+          "date": "2026-12-18",
+          "close": 176.2
+        },
+        {
+          "date": "2026-12-21",
+          "close": 179.0
+        },
+        {
+          "date": "2026-12-22",
+          "close": 179.6
+        },
+        {
+          "date": "2026-12-23",
+          "close": 179.1
+        },
+        {
+          "date": "2026-12-24",
+          "close": 180.6
+        },
+        {
+          "date": "2026-12-25",
+          "close": 182.5
+        },
+        {
+          "date": "2026-12-28",
+          "close": 183.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 182.4
+        },
+        {
+          "date": "2026-12-30",
+          "close": 187.5
         }
       ]
     }
@@ -23269,7 +24461,7 @@
       "pattern_name_ja": "ダブルトップ",
       "win_rate": 93,
       "direction": "sell",
-      "current_price": 1648.0,
+      "current_price": 1631.5,
       "signal_price": 1666.0,
       "pattern_detail": {
         "start_date": "2026-08-28",
@@ -23299,10 +24491,6 @@
       },
       "confidence": "low",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1695.5
-        },
         {
           "date": "2026-08-19",
           "close": 1732.5
@@ -23658,6 +24846,10 @@
         {
           "date": "2026-12-29",
           "close": 1648.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1631.5
         }
       ]
     },
@@ -23668,7 +24860,7 @@
       "pattern_name_ja": "ダブルトップ",
       "win_rate": 93,
       "direction": "sell",
-      "current_price": 1109.5,
+      "current_price": 1105.5,
       "signal_price": 1132.0,
       "pattern_detail": {
         "start_date": "2026-10-23",
@@ -23698,10 +24890,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 1105.0
-        },
         {
           "date": "2026-08-19",
           "close": 1113.0
@@ -24057,405 +25245,10 @@
         {
           "date": "2026-12-29",
           "close": 1109.5
-        }
-      ]
-    },
-    {
-      "ticker": "7270.T",
-      "name": "SUBARU",
-      "pattern": "double_top",
-      "pattern_name_ja": "ダブルトップ",
-      "win_rate": 93,
-      "direction": "sell",
-      "current_price": 2928.0,
-      "signal_price": 2694.5,
-      "pattern_detail": {
-        "start_date": "2026-11-05",
-        "end_date": "2026-12-17",
-        "key_points": [
-          {
-            "date": "2026-11-05",
-            "price": 2883.0,
-            "label": "top_1"
-          },
-          {
-            "date": "2026-11-24",
-            "price": 2694.5,
-            "label": "neckline"
-          },
-          {
-            "date": "2026-12-07",
-            "price": 2844.5,
-            "label": "top_2"
-          },
-          {
-            "date": "2026-12-17",
-            "price": 2677.0,
-            "label": "breakout"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 2588.5
-        },
-        {
-          "date": "2026-08-19",
-          "close": 2518.5
-        },
-        {
-          "date": "2026-08-20",
-          "close": 2633.5
-        },
-        {
-          "date": "2026-08-21",
-          "close": 2655.5
-        },
-        {
-          "date": "2026-08-24",
-          "close": 2655.5
-        },
-        {
-          "date": "2026-08-25",
-          "close": 2613.0
-        },
-        {
-          "date": "2026-08-26",
-          "close": 2625.5
-        },
-        {
-          "date": "2026-08-27",
-          "close": 2585.0
-        },
-        {
-          "date": "2026-08-28",
-          "close": 2639.0
-        },
-        {
-          "date": "2026-08-31",
-          "close": 2668.0
-        },
-        {
-          "date": "2026-09-01",
-          "close": 2735.5
-        },
-        {
-          "date": "2026-09-02",
-          "close": 2666.0
-        },
-        {
-          "date": "2026-09-03",
-          "close": 2655.0
-        },
-        {
-          "date": "2026-09-04",
-          "close": 2637.5
-        },
-        {
-          "date": "2026-09-07",
-          "close": 2640.5
-        },
-        {
-          "date": "2026-09-08",
-          "close": 2539.5
-        },
-        {
-          "date": "2026-09-09",
-          "close": 2555.5
-        },
-        {
-          "date": "2026-09-10",
-          "close": 2561.0
-        },
-        {
-          "date": "2026-09-11",
-          "close": 2619.5
-        },
-        {
-          "date": "2026-09-14",
-          "close": 2649.0
-        },
-        {
-          "date": "2026-09-15",
-          "close": 2629.0
-        },
-        {
-          "date": "2026-09-16",
-          "close": 2625.5
-        },
-        {
-          "date": "2026-09-17",
-          "close": 2686.5
-        },
-        {
-          "date": "2026-09-18",
-          "close": 2632.5
-        },
-        {
-          "date": "2026-09-24",
-          "close": 2628.0
-        },
-        {
-          "date": "2026-09-25",
-          "close": 2660.0
-        },
-        {
-          "date": "2026-09-28",
-          "close": 2572.0
-        },
-        {
-          "date": "2026-09-29",
-          "close": 2534.0
-        },
-        {
-          "date": "2026-09-30",
-          "close": 2550.0
-        },
-        {
-          "date": "2026-10-01",
-          "close": 2537.0
-        },
-        {
-          "date": "2026-10-02",
-          "close": 2487.0
-        },
-        {
-          "date": "2026-10-05",
-          "close": 2511.5
-        },
-        {
-          "date": "2026-10-06",
-          "close": 2532.5
-        },
-        {
-          "date": "2026-10-07",
-          "close": 2539.5
-        },
-        {
-          "date": "2026-10-08",
-          "close": 2544.5
-        },
-        {
-          "date": "2026-10-09",
-          "close": 2539.5
-        },
-        {
-          "date": "2026-10-13",
-          "close": 2590.5
-        },
-        {
-          "date": "2026-10-14",
-          "close": 2588.0
-        },
-        {
-          "date": "2026-10-15",
-          "close": 2604.0
-        },
-        {
-          "date": "2026-10-16",
-          "close": 2643.0
-        },
-        {
-          "date": "2026-10-19",
-          "close": 2648.0
-        },
-        {
-          "date": "2026-10-20",
-          "close": 2648.0
-        },
-        {
-          "date": "2026-10-21",
-          "close": 2635.0
-        },
-        {
-          "date": "2026-10-22",
-          "close": 2646.0
-        },
-        {
-          "date": "2026-10-23",
-          "close": 2665.0
-        },
-        {
-          "date": "2026-10-26",
-          "close": 2652.5
-        },
-        {
-          "date": "2026-10-27",
-          "close": 2622.5
-        },
-        {
-          "date": "2026-10-28",
-          "close": 2579.5
-        },
-        {
-          "date": "2026-10-29",
-          "close": 2618.5
-        },
-        {
-          "date": "2026-10-30",
-          "close": 2663.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 2646.0
-        },
-        {
-          "date": "2026-11-04",
-          "close": 2644.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 2883.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 2718.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 2789.5
-        },
-        {
-          "date": "2026-11-10",
-          "close": 2821.5
-        },
-        {
-          "date": "2026-11-11",
-          "close": 2736.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 2800.5
-        },
-        {
-          "date": "2026-11-13",
-          "close": 2792.5
-        },
-        {
-          "date": "2026-11-16",
-          "close": 2814.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 2802.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 2776.5
-        },
-        {
-          "date": "2026-11-19",
-          "close": 2775.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 2697.5
-        },
-        {
-          "date": "2026-11-24",
-          "close": 2694.5
-        },
-        {
-          "date": "2026-11-25",
-          "close": 2740.5
-        },
-        {
-          "date": "2026-11-26",
-          "close": 2714.5
-        },
-        {
-          "date": "2026-11-27",
-          "close": 2759.5
-        },
-        {
-          "date": "2026-11-30",
-          "close": 2787.5
-        },
-        {
-          "date": "2026-12-01",
-          "close": 2805.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 2787.0
-        },
-        {
-          "date": "2026-12-03",
-          "close": 2798.5
-        },
-        {
-          "date": "2026-12-04",
-          "close": 2799.0
-        },
-        {
-          "date": "2026-12-07",
-          "close": 2844.5
-        },
-        {
-          "date": "2026-12-08",
-          "close": 2763.5
-        },
-        {
-          "date": "2026-12-09",
-          "close": 2746.5
-        },
-        {
-          "date": "2026-12-10",
-          "close": 2754.0
-        },
-        {
-          "date": "2026-12-11",
-          "close": 2756.5
-        },
-        {
-          "date": "2026-12-14",
-          "close": 2836.5
-        },
-        {
-          "date": "2026-12-15",
-          "close": 2819.5
-        },
-        {
-          "date": "2026-12-16",
-          "close": 2702.5
-        },
-        {
-          "date": "2026-12-17",
-          "close": 2677.0
-        },
-        {
-          "date": "2026-12-18",
-          "close": 2695.5
-        },
-        {
-          "date": "2026-12-21",
-          "close": 2788.5
-        },
-        {
-          "date": "2026-12-22",
-          "close": 2898.5
-        },
-        {
-          "date": "2026-12-23",
-          "close": 2886.5
-        },
-        {
-          "date": "2026-12-24",
-          "close": 2930.0
-        },
-        {
-          "date": "2026-12-25",
-          "close": 2925.5
-        },
-        {
-          "date": "2026-12-28",
-          "close": 2905.0
         },
         {
-          "date": "2026-12-29",
-          "close": 2928.0
+          "date": "2026-12-30",
+          "close": 1105.5
         }
       ]
     },
@@ -24466,7 +25259,7 @@
       "pattern_name_ja": "ダブルトップ",
       "win_rate": 93,
       "direction": "sell",
-      "current_price": 4613.0,
+      "current_price": 4680.0,
       "signal_price": 4597.0,
       "pattern_detail": {
         "start_date": "2026-10-15",
@@ -24496,10 +25289,6 @@
       },
       "confidence": "medium",
       "ohlcv": [
-        {
-          "date": "2026-08-18",
-          "close": 4303.0
-        },
         {
           "date": "2026-08-19",
           "close": 4241.0
@@ -24855,6 +25644,808 @@
         {
           "date": "2026-12-29",
           "close": 4613.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4680.0
+        }
+      ]
+    },
+    {
+      "ticker": "9104.T",
+      "name": "商船三井",
+      "pattern": "spike_top",
+      "pattern_name_ja": "スパイクトップ",
+      "win_rate": 90,
+      "direction": "sell",
+      "current_price": 2587.5,
+      "signal_price": 2587.5,
+      "pattern_detail": {
+        "start_date": "2026-12-16",
+        "end_date": "2026-12-30",
+        "key_points": [
+          {
+            "date": "2026-12-16",
+            "price": 6421.0,
+            "label": "pre_rise"
+          },
+          {
+            "date": "2026-12-23",
+            "price": 7073.0,
+            "label": "top"
+          },
+          {
+            "date": "2026-12-30",
+            "price": 2587.5,
+            "label": "post_drop"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 6966.0
+        },
+        {
+          "date": "2026-08-20",
+          "close": 6957.0
+        },
+        {
+          "date": "2026-08-21",
+          "close": 7278.0
+        },
+        {
+          "date": "2026-08-24",
+          "close": 7275.0
+        },
+        {
+          "date": "2026-08-25",
+          "close": 7214.0
+        },
+        {
+          "date": "2026-08-26",
+          "close": 7074.0
+        },
+        {
+          "date": "2026-08-27",
+          "close": 7003.0
+        },
+        {
+          "date": "2026-08-28",
+          "close": 7096.0
+        },
+        {
+          "date": "2026-08-31",
+          "close": 7006.0
+        },
+        {
+          "date": "2026-09-01",
+          "close": 7047.0
+        },
+        {
+          "date": "2026-09-02",
+          "close": 7038.0
+        },
+        {
+          "date": "2026-09-03",
+          "close": 7190.0
+        },
+        {
+          "date": "2026-09-04",
+          "close": 6969.0
+        },
+        {
+          "date": "2026-09-07",
+          "close": 7164.0
+        },
+        {
+          "date": "2026-09-08",
+          "close": 7114.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 7039.0
+        },
+        {
+          "date": "2026-09-10",
+          "close": 6980.0
+        },
+        {
+          "date": "2026-09-11",
+          "close": 7046.0
+        },
+        {
+          "date": "2026-09-14",
+          "close": 7109.0
+        },
+        {
+          "date": "2026-09-15",
+          "close": 7025.0
+        },
+        {
+          "date": "2026-09-16",
+          "close": 7149.0
+        },
+        {
+          "date": "2026-09-17",
+          "close": 7438.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 7240.0
+        },
+        {
+          "date": "2026-09-24",
+          "close": 7104.0
+        },
+        {
+          "date": "2026-09-25",
+          "close": 7106.0
+        },
+        {
+          "date": "2026-09-28",
+          "close": 7021.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 6900.0
+        },
+        {
+          "date": "2026-09-30",
+          "close": 7090.0
+        },
+        {
+          "date": "2026-10-01",
+          "close": 7053.0
+        },
+        {
+          "date": "2026-10-02",
+          "close": 7137.0
+        },
+        {
+          "date": "2026-10-05",
+          "close": 7049.0
+        },
+        {
+          "date": "2026-10-06",
+          "close": 7146.0
+        },
+        {
+          "date": "2026-10-07",
+          "close": 7058.0
+        },
+        {
+          "date": "2026-10-08",
+          "close": 7118.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 7301.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 7557.0
+        },
+        {
+          "date": "2026-10-14",
+          "close": 7658.0
+        },
+        {
+          "date": "2026-10-15",
+          "close": 7297.0
+        },
+        {
+          "date": "2026-10-16",
+          "close": 7351.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 7527.0
+        },
+        {
+          "date": "2026-10-20",
+          "close": 7420.0
+        },
+        {
+          "date": "2026-10-21",
+          "close": 7469.0
+        },
+        {
+          "date": "2026-10-22",
+          "close": 7375.0
+        },
+        {
+          "date": "2026-10-23",
+          "close": 7207.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 7382.0
+        },
+        {
+          "date": "2026-10-27",
+          "close": 7436.0
+        },
+        {
+          "date": "2026-10-28",
+          "close": 7347.0
+        },
+        {
+          "date": "2026-10-29",
+          "close": 7457.0
+        },
+        {
+          "date": "2026-10-30",
+          "close": 7672.0
+        },
+        {
+          "date": "2026-11-02",
+          "close": 7579.0
+        },
+        {
+          "date": "2026-11-04",
+          "close": 7640.0
+        },
+        {
+          "date": "2026-11-05",
+          "close": 6976.0
+        },
+        {
+          "date": "2026-11-06",
+          "close": 6516.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 6440.0
+        },
+        {
+          "date": "2026-11-10",
+          "close": 6485.0
+        },
+        {
+          "date": "2026-11-11",
+          "close": 6625.0
+        },
+        {
+          "date": "2026-11-12",
+          "close": 6735.0
+        },
+        {
+          "date": "2026-11-13",
+          "close": 6827.0
+        },
+        {
+          "date": "2026-11-16",
+          "close": 6696.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 6652.0
+        },
+        {
+          "date": "2026-11-18",
+          "close": 6734.0
+        },
+        {
+          "date": "2026-11-19",
+          "close": 6522.0
+        },
+        {
+          "date": "2026-11-20",
+          "close": 6444.0
+        },
+        {
+          "date": "2026-11-24",
+          "close": 6570.0
+        },
+        {
+          "date": "2026-11-25",
+          "close": 6543.0
+        },
+        {
+          "date": "2026-11-26",
+          "close": 6622.0
+        },
+        {
+          "date": "2026-11-27",
+          "close": 6715.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 6743.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 6856.0
+        },
+        {
+          "date": "2026-12-02",
+          "close": 6893.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 6980.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 6898.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 6896.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 6856.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 6899.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 6851.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 6628.0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 6661.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6558.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 6421.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 6581.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 6695.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 6855.0
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6997.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 7073.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 7066.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 7059.0
+        },
+        {
+          "date": "2026-12-28",
+          "close": 2376.7
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2467.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2587.5
+        }
+      ]
+    },
+    {
+      "ticker": "4324.T",
+      "name": "電通G",
+      "pattern": "descending_triangle",
+      "pattern_name_ja": "ディセンディングトライアングル",
+      "win_rate": 75,
+      "direction": "sell",
+      "current_price": 3494.0,
+      "signal_price": 3412.5,
+      "pattern_detail": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-12-18",
+        "key_points": [
+          {
+            "date": "2026-07-29",
+            "price": 3874.0,
+            "label": "resistance_start"
+          },
+          {
+            "date": "2026-07-23",
+            "price": 3362.0,
+            "label": "support_1"
+          },
+          {
+            "date": "2026-08-12",
+            "price": 3800.0,
+            "label": "resistance_end"
+          },
+          {
+            "date": "2026-08-05",
+            "price": 3463.0,
+            "label": "support_2"
+          },
+          {
+            "date": "2026-12-18",
+            "price": 3367.0,
+            "label": "breakdown"
+          }
+        ]
+      },
+      "confidence": "low",
+      "ohlcv": [
+        {
+          "date": "2026-08-19",
+          "close": 3474.0
+        },
+        {
+          "date": "2026-08-20",
+          "close": 3582.0
+        },
+        {
+          "date": "2026-08-21",
+          "close": 3519.0
+        },
+        {
+          "date": "2026-08-24",
+          "close": 3584.0
+        },
+        {
+          "date": "2026-08-25",
+          "close": 3641.0
+        },
+        {
+          "date": "2026-08-26",
+          "close": 3618.0
+        },
+        {
+          "date": "2026-08-27",
+          "close": 3535.0
+        },
+        {
+          "date": "2026-08-28",
+          "close": 3662.0
+        },
+        {
+          "date": "2026-08-31",
+          "close": 3704.0
+        },
+        {
+          "date": "2026-09-01",
+          "close": 3726.0
+        },
+        {
+          "date": "2026-09-02",
+          "close": 3654.0
+        },
+        {
+          "date": "2026-09-03",
+          "close": 3700.0
+        },
+        {
+          "date": "2026-09-04",
+          "close": 3761.0
+        },
+        {
+          "date": "2026-09-07",
+          "close": 3630.0
+        },
+        {
+          "date": "2026-09-08",
+          "close": 3607.0
+        },
+        {
+          "date": "2026-09-09",
+          "close": 3535.0
+        },
+        {
+          "date": "2026-09-10",
+          "close": 3587.0
+        },
+        {
+          "date": "2026-09-11",
+          "close": 3577.0
+        },
+        {
+          "date": "2026-09-14",
+          "close": 3676.0
+        },
+        {
+          "date": "2026-09-15",
+          "close": 3633.0
+        },
+        {
+          "date": "2026-09-16",
+          "close": 3623.0
+        },
+        {
+          "date": "2026-09-17",
+          "close": 3633.0
+        },
+        {
+          "date": "2026-09-18",
+          "close": 3591.0
+        },
+        {
+          "date": "2026-09-24",
+          "close": 3561.0
+        },
+        {
+          "date": "2026-09-25",
+          "close": 3585.0
+        },
+        {
+          "date": "2026-09-28",
+          "close": 3589.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 3538.0
+        },
+        {
+          "date": "2026-09-30",
+          "close": 3563.0
+        },
+        {
+          "date": "2026-10-01",
+          "close": 3564.0
+        },
+        {
+          "date": "2026-10-02",
+          "close": 3556.0
+        },
+        {
+          "date": "2026-10-05",
+          "close": 3535.0
+        },
+        {
+          "date": "2026-10-06",
+          "close": 3511.0
+        },
+        {
+          "date": "2026-10-07",
+          "close": 3526.0
+        },
+        {
+          "date": "2026-10-08",
+          "close": 3571.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 3596.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 3630.0
+        },
+        {
+          "date": "2026-10-14",
+          "close": 3659.0
+        },
+        {
+          "date": "2026-10-15",
+          "close": 3743.0
+        },
+        {
+          "date": "2026-10-16",
+          "close": 3839.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 3820.0
+        },
+        {
+          "date": "2026-10-20",
+          "close": 3830.0
+        },
+        {
+          "date": "2026-10-21",
+          "close": 3776.0
+        },
+        {
+          "date": "2026-10-22",
+          "close": 3796.0
+        },
+        {
+          "date": "2026-10-23",
+          "close": 3792.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 3789.0
+        },
+        {
+          "date": "2026-10-27",
+          "close": 3747.0
+        },
+        {
+          "date": "2026-10-28",
+          "close": 3679.0
+        },
+        {
+          "date": "2026-10-29",
+          "close": 3644.0
+        },
+        {
+          "date": "2026-10-30",
+          "close": 3789.0
+        },
+        {
+          "date": "2026-11-02",
+          "close": 3814.0
+        },
+        {
+          "date": "2026-11-04",
+          "close": 3860.0
+        },
+        {
+          "date": "2026-11-05",
+          "close": 4105.0
+        },
+        {
+          "date": "2026-11-06",
+          "close": 3867.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 3964.0
+        },
+        {
+          "date": "2026-11-10",
+          "close": 3910.0
+        },
+        {
+          "date": "2026-11-11",
+          "close": 3840.0
+        },
+        {
+          "date": "2026-11-12",
+          "close": 3896.0
+        },
+        {
+          "date": "2026-11-13",
+          "close": 3964.0
+        },
+        {
+          "date": "2026-11-16",
+          "close": 3986.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 3862.0
+        },
+        {
+          "date": "2026-11-18",
+          "close": 3786.0
+        },
+        {
+          "date": "2026-11-19",
+          "close": 3786.0
+        },
+        {
+          "date": "2026-11-20",
+          "close": 3683.0
+        },
+        {
+          "date": "2026-11-24",
+          "close": 3644.0
+        },
+        {
+          "date": "2026-11-25",
+          "close": 3721.0
+        },
+        {
+          "date": "2026-11-26",
+          "close": 3703.0
+        },
+        {
+          "date": "2026-11-27",
+          "close": 3615.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 3596.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 3599.0
+        },
+        {
+          "date": "2026-12-02",
+          "close": 3600.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 3592.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3589.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3520.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 3568.0
+        },
+        {
+          "date": "2026-12-09",
+          "close": 3652.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 3639.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 3493.0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 3496.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3507.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3418.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3428.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 3367.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 3439.0
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3522.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3466.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 3474.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3496.0
+        },
+        {
+          "date": "2026-12-28",
+          "close": 3467.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3475.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3494.0
         }
       ]
     }
@@ -24874,10 +26465,10 @@
         "avg_return": -1.28
       },
       "ascending_pennant": {
-        "count": 61,
-        "wins": 31,
-        "win_rate": 50.8,
-        "avg_return": -0.15
+        "count": 62,
+        "wins": 32,
+        "win_rate": 51.6,
+        "avg_return": 0.25
       },
       "cup_with_handle": {
         "count": 110,
@@ -24904,10 +26495,10 @@
         "avg_return": -1.71
       },
       "double_top": {
-        "count": 52,
+        "count": 79,
         "wins": 16,
-        "win_rate": 30.8,
-        "avg_return": -2.3
+        "win_rate": 20.3,
+        "avg_return": -4.46
       },
       "spike_top": {
         "count": 95,
@@ -24916,16 +26507,16 @@
         "avg_return": -5.07
       },
       "triple_top": {
-        "count": 12,
+        "count": 21,
         "wins": 0,
         "win_rate": 0.0,
-        "avg_return": -2.67
+        "avg_return": -1.77
       },
       "descending_triangle": {
-        "count": 49,
+        "count": 55,
         "wins": 25,
-        "win_rate": 51.0,
-        "avg_return": 0.02
+        "win_rate": 45.5,
+        "avg_return": -0.09
       },
       "falling_wedge": {
         "count": 43,
@@ -24940,8 +26531,8 @@
         "avg_return": -1.4
       }
     },
-    "overall_win_rate": 40.0,
-    "total_verified": 767,
+    "overall_win_rate": 38.0,
+    "total_verified": 810,
     "hold_days": 10
   }
 }
